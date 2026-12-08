@@ -1,3 +1,4 @@
 Inventory Managment system -Main
+Inventory Managment system -feature
 product:Mobile
 Quantity:20
