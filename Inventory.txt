@@ -1,3 +1,3 @@
 Inventory Managment system
-product:Laptop
-Quantity:10
+product:Mobile
+Quantity:20
